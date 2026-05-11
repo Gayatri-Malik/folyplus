@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Folyplus | Hair Fixing Center | Haryana & Rajasthan</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefcf7;
+            color: #1e1e2a;
+            scroll-behavior: smooth;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* header / navbar */
+        header {
+            background: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03), 0 2px 6px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(0px);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 18px 0;
+        }
+
+        .logo h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #976b3a, #c9954e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo span {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #a5713e;
+            display: block;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #2c2c2e;
+            transition: 0.2s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #c2823a;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* buttons */
+        .btn {
+            display: inline-block;
+            background: #b47c44;
+            color: white;
+            padding: 10px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.25s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #b47c44;
+            color: #b47c44;
+        }
+
+        .btn-outline:hover {
+            background: #b47c44;
+            color: white;
+        }
+
+        .btn:hover {
+            background: #9b6637;
+            transform: translateY(-2px);
+        }
+
+        /* hero section */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 50px 0 30px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content .badge {
+            background: #f3e5d8;
+            color: #a3632a;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 18px;
+            color: #1e2a2e;
+        }
+
+        .hero-content p {
+            color: #4a4a55;
+            margin-bottom: 28px;
+            font-size: 1.05rem;
+        }
+
+        .price-highlight {
+            background: #fff3e6;
+            padding: 12px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 24px;
+        }
+
+        .hero-image {
+            flex: 1;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: 0.3s;
+        }
+
+        /* section titles */
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-align: center;
+            color: #2d2f36;
+            letter-spacing: -0.3px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #6b6b7a;
+            max-width: 650px;
+            margin: 0 auto 48px auto;
+        }
+
+        /* cards grid */
+        .services-grid,
+        .branch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin: 40px 0;
+        }
+
+        .service-card,
+        .branch-card {
+            background: white;
+            border-radius: 28px;
+            padding: 28px 20px;
+            transition: 0.25s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f0ebe3;
+            text-align: center;
+        }
+
+        .service-card i,
+        .branch-card i {
+            font-size: 2.8rem;
+            color: #c2823a;
+            margin-bottom: 18px;
+        }
+
+        .service-card h3,
+        .branch-card h3 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .price-tag {
+            font-weight: 800;
+            color: #b47c44;
+            font-size: 1.3rem;
+            margin: 12px 0;
+        }
+
+        .small-note {
+            font-size: 0.8rem;
+            color: #787885;
+        }
+
+        .branch-card p {
+            margin: 8px 0;
+        }
+
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            margin: 50px 0;
+        }
+
+        .gallery-item {
+            flex: 1 1 240px;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
+            transition: 0.2s;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .consult-card {
+            background: linear-gradient(135deg, #faf3ea, #fef7f0);
+            border-radius: 48px;
+            padding: 40px 32px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 35px;
+        }
+
+        .contact-detail {
+            background: white;
+            padding: 20px 28px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-detail i {
+            font-size: 1.8rem;
+            color: #b47c44;
+        }
+
+        footer {
+            background: #1e1e24;
+            color: #e0e0e0;
+            padding: 32px 0;
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px 0;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2.3rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .contact-detail {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>FOLYPLUS</h1>
+                    <span>Hair Fixing Center</span>
+                </div>
+                <div class="mobile-menu" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#branches">Branches</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-content">
+                        <div class="badge">Haryana & Rajasthan | Since 2015</div>
+                        <h1>Rediscover Your <br>Confidence with <span style="color:#c2823a;">Folyplus</span></h1>
+                        <p>Premium Hair Patches • Laser Treatments • Ladies Wigs • Professional Hair Services.<br> Free
+                            consultation & expert guidance for your hair & scalp condition.</p>
+                        <div class="price-highlight">
+                            <strong>🔥 Hair Patch Starting from ₹7,999/-</strong> | Ladies Wig ₹10,999/-
+                        </div>
+                        <div>
+                            <a href="#contact" class="btn">📞 Book Free Consultation</a>
+                            <a href="#services" class="btn btn-outline" style="margin-left: 12px;">Explore Services</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://placehold.co/600x500/EEE5DD/B17B44?text=Folyplus+Hair+Transformation&font=montserrat"
+                            alt="Hair Patch Professional Look">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services + Pricing -->
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title">Our Premium Hair Solutions</h2>
+                <p class="section-sub">Advanced hair patches, laser treatments, ladies wigs & expert styling —
+                    customized for you.</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-user-check"></i>
+                        <h3>Hair Patch</h3>
+                        <div class="price-tag">₹7,999/- onwards</div>
+                        <p>Undetectable natural look, premium skin base & poly. Starting from 7999.</p>
+                        <div style="margin-top: 12px; background:#f8f2ea; border-radius:20px; padding: 8px;">
+                            <strong>Service without color:</strong> ₹500–₹600 (depends on patch)<br>
+                            <strong>Service with hair color:</strong> ₹800–₹900 (depends on patch)
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-female"></i>
+                        <h3>Ladies Wig</h3>
+                        <div class="price-tag">₹10,999/- onwards</div>
+                        <p>Natural human hair wigs, silk base, breathable & fully customizable style.</p>
+                        <p class="small-note">Custom length & density available</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Laser Therapy</h3>
+                        <div class="price-tag">Advanced Treatments</div>
+                        <p>Stimulate hair growth, reduce hair fall, FDA-approved laser sessions.</p>
+                        <p class="small-note">Consultation + custom plan</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-cut"></i>
+                        <h3>Hair Service & Styling</h3>
+                        <p>Blending, trimming, repair, and complete makeover for patch/wearers.</p>
+                        <p class="small-note">Expert technicians with years of experience</p>
+                    </div>
+                </div>
+                <!-- extra clarification: free consult banner -->
+                <div
+                    style="background:#f2e6db; border-radius: 36px; padding: 20px 25px; text-align:center; margin: 20px 0;">
+                    <i class="fas fa-comment-dots" style="font-size: 2rem; color:#b47c44;"></i>
+                    <h3 style="margin-top: 8px;">✨ FREE Consultation & Personalized Guidance ✨</h3>
+                    <p>Based on your hair condition, scalp analysis, and lifestyle — we suggest the best patch/wig for
+                        you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Hair Patch Images -->
+        <section id="gallery">
+            <div class="container">
+                <h2 class="section-title">Real Transformations</h2>
+                <p class="section-sub">Natural hair patches & wigs — undetectable & life-changing</p>
+                <div class="image-gallery">
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x300/E9DCCF/B17B44?text=Hair+Patch+Realistic&font=montserrat"
+                            alt="Hair patch before after">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x300/DECBB8/B17B44?text=Ladies+Wig+Elegant&font=montserrat"
+                            alt="Ladies wig premium">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x300/C7B09A/B17B44?text=Hair+Service+Blending&font=montserrat"
+                            alt="Hair blending service">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x300/B69A7C/B17B44?text=Laser+Therapy&font=montserrat"
+                            alt="Laser hair treatment">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Branches Section -->
+        <section id="branches">
+            <div class="container">
+                <h2 class="section-title">Our Centers in Haryana & Rajasthan</h2>
+                <p class="section-sub">Visit us for expert consultation and premium service at any branch</p>
+                <div class="branch-grid">
+                    <div class="branch-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Gurugram</h3>
+                        <p>Sector 39, Main Market Road</p>
+                        <p><strong>📞</strong> +91-7060762281</p>
+                    </div>
+                    <div class="branch-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Rewari</h3>
+                        <p>Model Town, Sector 4</p>
+                        <p><strong>📞</strong> +91-9625061129</p>
+                    </div>
+                    <div class="branch-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Alwar (Rajasthan)</h3>
+                        <p>Model Town, Near Petrol Pump</p>
+                        <p><strong>📞</strong> +91-7060762281</p>
+                    </div>
+                    <div class="branch-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Bhiwadi</h3>
+                        <p>Sector 5, Main Market</p>
+                        <p><strong>📞</strong> +91-9625061129</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Consultation -->
+        <section id="contact">
+            <div class="container">
+                <div class="consult-card">
+                    <i class="fas fa-headset" style="font-size: 2.5rem; color:#c2823a;"></i>
+                    <h2 style="margin: 15px 0;">Get Your Free Consultation</h2>
+                    <p style="max-width: 650px; margin: 0 auto;">Talk to our hair experts — Puneet Malik & Deeptoi
+                        Malik.<br> We provide complete guidance for hair patches, wigs & treatments.</p>
+                    <div class="contact-info">
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Puneet Malik</strong><br>
+                                <a href="tel:7060762281" style="text-decoration:none; color:#b47c44;">+91-7060762281</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Deeptoi Malik</strong><br>
+                                <a href="tel:9625061129" style="text-decoration:none; color:#b47c44;">+91-9625061129</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email Query</strong><br>
+                                <a href="mailto:puneetmalik977@gmail.com"
+                                    style="text-decoration:none; color:#b47c44;">puneetmalik977@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 32px; font-weight: 500;">📌 <strong>Free guidance + analysis</strong> — walk
+                        in any branch or call to book appointment.</p>
+                    <div style="margin-top: 25px;">
+                        <a href="mailto:puneetmalik977@gmail.com?subject=Folyplus%20Consultation%20Request"
+                            class="btn">✉️ Mail your Query</a>
+                        <a href="tel:7060762281" class="btn btn-outline" style="margin-left: 12px;">📞 Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Folyplus Hair Fixing Center | Serving Haryana & Rajasthan (Gurugram, Rewari, Alwar, Bhiwadi)</p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">Premium Hair Patches • Laser Treatments • Ladies Wigs •
+                Professional Styling</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        mobileBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+
+        // Smooth scroll + active class update
+        const links = document.querySelectorAll('.nav-links a');
+        links.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navLinks.classList.remove('show'); // close mobile menu after click
+                    // update active class
+                    links.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // update active class on scroll
+        window.addEventListener('scroll', () => {
+            let scrollPos = window.scrollY + 100;
+            const sections = ['home', 'services', 'gallery', 'branches', 'contact'];
+            sections.forEach(sec => {
+                const section = document.getElementById(sec);
+                if (section) {
+                    const offsetTop = section.offsetTop;
+                    const offsetHeight = section.offsetHeight;
+                    if (scrollPos >= offsetTop && scrollPos < offsetTop + offsetHeight) {
+                        const correspondingLink = document.querySelector(`.nav-links a[href="#${sec}"]`);
+                        if (correspondingLink) {
+                            links.forEach(link => link.classList.remove('active'));
+                            correspondingLink.classList.add('active');
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
