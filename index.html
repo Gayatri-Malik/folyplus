@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Folyplus | Hair Fixing Center | Haryana & Rajasthan</title>
-    <!-- Google Fonts & Font Awesome -->
+    <title>Fit Box | Elite Gym & Personal Training</title>
+    <!-- Google Fonts & Font Awesome Icons -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
         rel="stylesheet">
@@ -19,591 +19,595 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #fefcf7;
-            color: #1e1e2a;
-            scroll-behavior: smooth;
+            background-color: #05070a;
+            color: #eef2ff;
             line-height: 1.5;
+            scroll-behavior: smooth;
         }
 
+        /* custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #11181f;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #e63946;
+            border-radius: 10px;
+        }
+
+        /* whole container */
         .container {
-            max-width: 1280px;
+            max-width: 1400px;
             margin: 0 auto;
-            padding: 0 28px;
+            padding: 20px 30px;
         }
 
-        /* header / navbar */
-        header {
-            background: #ffffff;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03), 0 2px 6px rgba(0, 0, 0, 0.05);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            backdrop-filter: blur(0px);
-        }
-
+        /* header / navigation */
         .navbar {
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            padding: 18px 0;
+            padding: 20px 0 20px;
+            border-bottom: 2px solid #e63946;
+            margin-bottom: 40px;
         }
 
-        .logo h1 {
-            font-size: 1.9rem;
+        .logo {
+            font-size: 2rem;
             font-weight: 800;
             letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #976b3a, #c9954e);
-            background-clip: text;
+            background: linear-gradient(135deg, #fff 30%, #e63946 80%);
             -webkit-background-clip: text;
+            background-clip: text;
             color: transparent;
         }
 
         .logo span {
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: #a5713e;
-            display: block;
-            letter-spacing: 0.5px;
+            background: none;
+            color: #e63946;
+            -webkit-background-clip: unset;
         }
 
         .nav-links {
             display: flex;
-            gap: 32px;
-            list-style: none;
+            gap: 2rem;
         }
 
         .nav-links a {
+            color: #cdd9f4;
             text-decoration: none;
             font-weight: 600;
-            color: #2c2c2e;
             transition: 0.2s;
-            font-size: 1rem;
         }
 
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: #c2823a;
+        .nav-links a:hover {
+            color: #e63946;
         }
 
-        .mobile-menu {
-            display: none;
-            font-size: 1.8rem;
-            cursor: pointer;
-        }
-
-        /* buttons */
-        .btn {
-            display: inline-block;
-            background: #b47c44;
-            color: white;
-            padding: 10px 28px;
-            border-radius: 40px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: 0.25s ease;
-            border: none;
-            cursor: pointer;
-            font-size: 0.9rem;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 2px solid #b47c44;
-            color: #b47c44;
-        }
-
-        .btn-outline:hover {
-            background: #b47c44;
-            color: white;
-        }
-
-        .btn:hover {
-            background: #9b6637;
-            transform: translateY(-2px);
-        }
-
-        /* hero section */
+        /* hero area with gym equipment vibe */
         .hero {
             display: flex;
             flex-wrap: wrap;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
             gap: 40px;
-            padding: 50px 0 30px;
+            margin-bottom: 70px;
+            background: linear-gradient(145deg, #0c1219 0%, #030609 100%);
+            border-radius: 48px;
+            padding: 30px 40px;
+            box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.6);
         }
 
-        .hero-content {
+        .hero-text {
             flex: 1;
         }
 
-        .hero-content .badge {
-            background: #f3e5d8;
-            color: #a3632a;
-            padding: 6px 16px;
-            border-radius: 40px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            display: inline-block;
-            margin-bottom: 20px;
-        }
-
-        .hero-content h1 {
+        .hero-text h1 {
             font-size: 3.2rem;
             font-weight: 800;
+            margin-bottom: 20px;
             line-height: 1.2;
-            margin-bottom: 18px;
-            color: #1e2a2e;
         }
 
-        .hero-content p {
-            color: #4a4a55;
-            margin-bottom: 28px;
-            font-size: 1.05rem;
+        .hero-text .highlight {
+            color: #e63946;
         }
 
-        .price-highlight {
-            background: #fff3e6;
-            padding: 12px 20px;
-            border-radius: 30px;
+        .hero-text p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            font-weight: 700;
+            border-radius: 40px;
+            text-decoration: none;
+            transition: 0.2s all;
             display: inline-block;
-            margin-bottom: 24px;
+            font-size: 0.9rem;
         }
 
-        .hero-image {
+        .btn-primary {
+            background: #e63946;
+            color: white;
+            border: none;
+            box-shadow: 0 8px 18px rgba(230, 57, 70, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #c1121f;
+            transform: scale(1.02);
+        }
+
+        .btn-outline {
+            border: 2px solid #e63946;
+            color: #e63946;
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: #e6394610;
+            border-color: #ff6b7c;
+        }
+
+        .hero-gallery {
             flex: 1;
-            border-radius: 32px;
-            overflow: hidden;
-            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.2);
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
         }
 
-        .hero-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: 0.3s;
-        }
-
-        /* section titles */
-        .section-title {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 16px;
-            text-align: center;
-            color: #2d2f36;
-            letter-spacing: -0.3px;
-        }
-
-        .section-sub {
-            text-align: center;
-            color: #6b6b7a;
-            max-width: 650px;
-            margin: 0 auto 48px auto;
-        }
-
-        /* cards grid */
-        .services-grid,
-        .branch-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 35px;
-            margin: 40px 0;
-        }
-
-        .service-card,
-        .branch-card {
-            background: white;
+        .equip-card {
+            background: #0f1722;
             border-radius: 28px;
-            padding: 28px 20px;
-            transition: 0.25s ease;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
-            border: 1px solid #f0ebe3;
+            padding: 15px;
             text-align: center;
+            width: 130px;
+            transition: 0.2s;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
         }
 
-        .service-card i,
-        .branch-card i {
-            font-size: 2.8rem;
-            color: #c2823a;
-            margin-bottom: 18px;
-        }
-
-        .service-card h3,
-        .branch-card h3 {
-            font-size: 1.7rem;
-            font-weight: 700;
+        .equip-card i {
+            font-size: 3rem;
+            color: #e63946;
             margin-bottom: 12px;
         }
 
-        .price-tag {
+        .equip-card span {
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* sections */
+        .section-title {
+            font-size: 2.2rem;
             font-weight: 800;
-            color: #b47c44;
-            font-size: 1.3rem;
+            margin: 50px 0 25px 0;
+            border-left: 6px solid #e63946;
+            padding-left: 20px;
+        }
+
+        .package-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 28px;
+            margin-bottom: 50px;
+        }
+
+        .package-card {
+            background: #0f1722;
+            border-radius: 32px;
+            padding: 28px 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #1e2a3a;
+            backdrop-filter: blur(2px);
+        }
+
+        .package-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px -12px rgba(230, 57, 70, 0.2);
+            border-color: #e6394666;
+        }
+
+        .package-title {
+            font-size: 1.9rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .price {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: #e63946;
+            margin: 15px 0;
+        }
+
+        .perks {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .perks li {
             margin: 12px 0;
-        }
-
-        .small-note {
-            font-size: 0.8rem;
-            color: #787885;
-        }
-
-        .branch-card p {
-            margin: 8px 0;
-        }
-
-        .image-gallery {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 24px;
-            justify-content: center;
-            margin: 50px 0;
-        }
-
-        .gallery-item {
-            flex: 1 1 240px;
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
-            transition: 0.2s;
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .consult-card {
-            background: linear-gradient(135deg, #faf3ea, #fef7f0);
-            border-radius: 48px;
-            padding: 40px 32px;
-            text-align: center;
-            margin: 40px 0;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 35px;
-        }
-
-        .contact-detail {
-            background: white;
-            padding: 20px 28px;
-            border-radius: 60px;
             display: flex;
             align-items: center;
-            gap: 15px;
-            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.05);
+            gap: 8px;
+            font-size: 0.9rem;
         }
 
-        .contact-detail i {
+        .perks li i {
+            color: #e63946;
+            width: 24px;
+        }
+
+        /* trainer table + fees */
+        .trainer-section {
+            background: #0b1017;
+            border-radius: 40px;
+            padding: 20px 20px 30px;
+            margin: 30px 0 50px;
+        }
+
+        .trainer-table-wrapper {
+            overflow-x: auto;
+        }
+
+        .trainer-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+
+        .trainer-table th,
+        .trainer-table td {
+            padding: 16px 12px;
+            text-align: left;
+            border-bottom: 1px solid #1f2a36;
+        }
+
+        .trainer-table th {
+            color: #e63946;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .trainer-table tr:hover td {
+            background: #131c26;
+        }
+
+        .badge-fee {
+            font-weight: 800;
+            color: #facc15;
+            background: #1e2a3600;
+        }
+
+        /* contact & consultation */
+        .consult-box {
+            display: flex;
+            flex-wrap: wrap;
+            background: linear-gradient(110deg, #0f1722 0%, #030609 100%);
+            border-radius: 48px;
+            padding: 40px;
+            margin: 40px 0;
+            gap: 30px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .consult-text h3 {
             font-size: 1.8rem;
-            color: #b47c44;
+            margin-bottom: 12px;
+        }
+
+        .consult-text .phone {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #e63946;
+            letter-spacing: 1px;
+        }
+
+        .free-badge {
+            background: #212e3c;
+            padding: 8px 18px;
+            border-radius: 60px;
+            display: inline-block;
+            font-weight: 600;
         }
 
         footer {
-            background: #1e1e24;
-            color: #e0e0e0;
-            padding: 32px 0;
-            margin-top: 60px;
             text-align: center;
+            margin-top: 60px;
+            padding: 30px 0;
+            border-top: 1px solid #1f2a36;
+            font-size: 0.85rem;
+            color: #7f8c9a;
         }
 
-        @media (max-width: 800px) {
+        @media (max-width: 750px) {
+            .container {
+                padding: 15px 20px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
             .navbar {
-                flex-wrap: wrap;
-            }
-
-            .nav-links {
-                display: none;
-                width: 100%;
                 flex-direction: column;
-                gap: 15px;
-                padding: 20px 0;
-            }
-
-            .nav-links.show {
-                display: flex;
-            }
-
-            .mobile-menu {
-                display: block;
-            }
-
-            .hero-content h1 {
-                font-size: 2.3rem;
+                gap: 12px;
             }
 
             .section-title {
                 font-size: 1.8rem;
             }
+        }
 
-            .contact-detail {
-                flex-direction: column;
-                text-align: center;
-            }
+        i.fas,
+        i.far {
+            font-size: inherit;
         }
     </style>
 </head>
 
 <body>
-    <header>
-        <div class="container">
-            <div class="navbar">
-                <div class="logo">
-                    <h1>FOLYPLUS</h1>
-                    <span>Hair Fixing Center</span>
-                </div>
-                <div class="mobile-menu" id="mobileMenuBtn">
-                    <i class="fas fa-bars"></i>
-                </div>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="#home" class="active">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
-                    <li><a href="#branches">Branches</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+
+    <div class="container">
+        <!-- Navigation -->
+        <div class="navbar">
+            <div class="logo">FIT<span>BOX</span></div>
+            <div class="nav-links">
+                <a href="#packages">Packages</a>
+                <a href="#trainers">Trainers</a>
+                <a href="#contact">Consultation</a>
             </div>
         </div>
-    </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home">
-            <div class="container">
-                <div class="hero">
-                    <div class="hero-content">
-                        <div class="badge">Haryana & Rajasthan | Since 2015</div>
-                        <h1>Rediscover Your <br>Confidence with <span style="color:#c2823a;">Folyplus</span></h1>
-                        <p>Premium Hair Patches • Laser Treatments • Ladies Wigs • Professional Hair Services.<br> Free
-                            consultation & expert guidance for your hair & scalp condition.</p>
-                        <div class="price-highlight">
-                            <strong>🔥 Hair Patch Starting from ₹7,999/-</strong> | Ladies Wig ₹10,999/-
-                        </div>
-                        <div>
-                            <a href="#contact" class="btn">📞 Book Free Consultation</a>
-                            <a href="#services" class="btn btn-outline" style="margin-left: 12px;">Explore Services</a>
-                        </div>
-                    </div>
-                    <div class="hero-image">
-                        <img src="https://placehold.co/600x500/EEE5DD/B17B44?text=Folyplus+Hair+Transformation&font=montserrat"
-                            alt="Hair Patch Professional Look">
-                    </div>
+        <!-- Hero section with Gym Equipments Visual -->
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Transform Your <span class="highlight">Body</span>,<br>Unlock Your <span
+                        class="highlight">Potential</span></h1>
+                <p>Premium gym & personal coaching • State-of-the-art equipment • science-backed
+                    programs.<br><strong>Free consultation once</strong> — just step in and feel the energy.</p>
+                <div class="btn-group">
+                    <a href="#packages" class="btn btn-primary">Get Membership <i class="fas fa-dumbbell"></i></a>
+                    <a href="#trainers" class="btn btn-outline">Meet Trainers →</a>
                 </div>
             </div>
-        </section>
-
-        <!-- Services + Pricing -->
-        <section id="services">
-            <div class="container">
-                <h2 class="section-title">Our Premium Hair Solutions</h2>
-                <p class="section-sub">Advanced hair patches, laser treatments, ladies wigs & expert styling —
-                    customized for you.</p>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <i class="fas fa-user-check"></i>
-                        <h3>Hair Patch</h3>
-                        <div class="price-tag">₹7,999/- onwards</div>
-                        <p>Undetectable natural look, premium skin base & poly. Starting from 7999.</p>
-                        <div style="margin-top: 12px; background:#f8f2ea; border-radius:20px; padding: 8px;">
-                            <strong>Service without color:</strong> ₹500–₹600 (depends on patch)<br>
-                            <strong>Service with hair color:</strong> ₹800–₹900 (depends on patch)
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-female"></i>
-                        <h3>Ladies Wig</h3>
-                        <div class="price-tag">₹10,999/- onwards</div>
-                        <p>Natural human hair wigs, silk base, breathable & fully customizable style.</p>
-                        <p class="small-note">Custom length & density available</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-bolt"></i>
-                        <h3>Laser Therapy</h3>
-                        <div class="price-tag">Advanced Treatments</div>
-                        <p>Stimulate hair growth, reduce hair fall, FDA-approved laser sessions.</p>
-                        <p class="small-note">Consultation + custom plan</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-cut"></i>
-                        <h3>Hair Service & Styling</h3>
-                        <p>Blending, trimming, repair, and complete makeover for patch/wearers.</p>
-                        <p class="small-note">Expert technicians with years of experience</p>
-                    </div>
-                </div>
-                <!-- extra clarification: free consult banner -->
-                <div
-                    style="background:#f2e6db; border-radius: 36px; padding: 20px 25px; text-align:center; margin: 20px 0;">
-                    <i class="fas fa-comment-dots" style="font-size: 2rem; color:#b47c44;"></i>
-                    <h3 style="margin-top: 8px;">✨ FREE Consultation & Personalized Guidance ✨</h3>
-                    <p>Based on your hair condition, scalp analysis, and lifestyle — we suggest the best patch/wig for
-                        you.</p>
-                </div>
+            <div class="hero-gallery">
+                <div class="equip-card"><i class="fas fa-dumbbell"></i><span>Dumbbells</span></div>
+                <div class="equip-card"><i class="fas fa-bicycle"></i><span>Spin Bikes</span></div>
+                <div class="equip-card"><i class="fas fa-tachometer-alt"></i><span>Treadmills</span></div>
+                <div class="equip-card"><i class="fas fa-weight-hanging"></i><span>Cable cross</span></div>
+                <div class="equip-card"><i class="fas fa-hand-holding-heart"></i><span>Kettlebells</span></div>
             </div>
-        </section>
-
-        <!-- Gallery / Hair Patch Images -->
-        <section id="gallery">
-            <div class="container">
-                <h2 class="section-title">Real Transformations</h2>
-                <p class="section-sub">Natural hair patches & wigs — undetectable & life-changing</p>
-                <div class="image-gallery">
-                    <div class="gallery-item">
-                        <img src="https://placehold.co/400x300/E9DCCF/B17B44?text=Hair+Patch+Realistic&font=montserrat"
-                            alt="Hair patch before after">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://placehold.co/400x300/DECBB8/B17B44?text=Ladies+Wig+Elegant&font=montserrat"
-                            alt="Ladies wig premium">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://placehold.co/400x300/C7B09A/B17B44?text=Hair+Service+Blending&font=montserrat"
-                            alt="Hair blending service">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://placehold.co/400x300/B69A7C/B17B44?text=Laser+Therapy&font=montserrat"
-                            alt="Laser hair treatment">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Branches Section -->
-        <section id="branches">
-            <div class="container">
-                <h2 class="section-title">Our Centers in Haryana & Rajasthan</h2>
-                <p class="section-sub">Visit us for expert consultation and premium service at any branch</p>
-                <div class="branch-grid">
-                    <div class="branch-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Gurugram</h3>
-                        <p>Sector 39, Main Market Road</p>
-                        <p><strong>📞</strong> +91-7060762281</p>
-                    </div>
-                    <div class="branch-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Rewari</h3>
-                        <p>Model Town, Sector 4</p>
-                        <p><strong>📞</strong> +91-9625061129</p>
-                    </div>
-                    <div class="branch-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Alwar (Rajasthan)</h3>
-                        <p>Model Town, Near Petrol Pump</p>
-                        <p><strong>📞</strong> +91-7060762281</p>
-                    </div>
-                    <div class="branch-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Bhiwadi</h3>
-                        <p>Sector 5, Main Market</p>
-                        <p><strong>📞</strong> +91-9625061129</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact & Consultation -->
-        <section id="contact">
-            <div class="container">
-                <div class="consult-card">
-                    <i class="fas fa-headset" style="font-size: 2.5rem; color:#c2823a;"></i>
-                    <h2 style="margin: 15px 0;">Get Your Free Consultation</h2>
-                    <p style="max-width: 650px; margin: 0 auto;">Talk to our hair experts — Puneet Malik & Deeptoi
-                        Malik.<br> We provide complete guidance for hair patches, wigs & treatments.</p>
-                    <div class="contact-info">
-                        <div class="contact-detail">
-                            <i class="fas fa-phone-alt"></i>
-                            <div>
-                                <strong>Puneet Malik</strong><br>
-                                <a href="tel:7060762281" style="text-decoration:none; color:#b47c44;">+91-7060762281</a>
-                            </div>
-                        </div>
-                        <div class="contact-detail">
-                            <i class="fas fa-phone-alt"></i>
-                            <div>
-                                <strong>Deeptoi Malik</strong><br>
-                                <a href="tel:9625061129" style="text-decoration:none; color:#b47c44;">+91-9625061129</a>
-                            </div>
-                        </div>
-                        <div class="contact-detail">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong>Email Query</strong><br>
-                                <a href="mailto:puneetmalik977@gmail.com"
-                                    style="text-decoration:none; color:#b47c44;">puneetmalik977@gmail.com</a>
-                            </div>
-                        </div>
-                    </div>
-                    <p style="margin-top: 32px; font-weight: 500;">📌 <strong>Free guidance + analysis</strong> — walk
-                        in any branch or call to book appointment.</p>
-                    <div style="margin-top: 25px;">
-                        <a href="mailto:puneetmalik977@gmail.com?subject=Folyplus%20Consultation%20Request"
-                            class="btn">✉️ Mail your Query</a>
-                        <a href="tel:7060762281" class="btn btn-outline" style="margin-left: 12px;">📞 Call Now</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>© 2025 Folyplus Hair Fixing Center | Serving Haryana & Rajasthan (Gurugram, Rewari, Alwar, Bhiwadi)</p>
-            <p style="margin-top: 10px; font-size: 0.8rem;">Premium Hair Patches • Laser Treatments • Ladies Wigs •
-                Professional Styling</p>
         </div>
-    </footer>
 
+        <!-- Packages Section: 1m , 3m , 6m, 12m with mentioned benefits -->
+        <div id="packages">
+            <div class="section-title"><i class="fas fa-tag"></i> MEMBERSHIP PLANS</div>
+            <div class="package-grid">
+                <!-- 1 Month -->
+                <div class="package-card">
+                    <div class="package-title">1 Month</div>
+                    <div class="price">₹ 2,000/-</div>
+                    <ul class="perks">
+                        <li><i class="fas fa-check-circle"></i> Full gym access</li>
+                        <li><i class="fas fa-check-circle"></i> Locker & changing rooms</li>
+                        <li><i class="fas fa-check-circle"></i> Cardio & strength zone</li>
+                        <li><i class="fas fa-check-circle"></i> Basic fitness assessment</li>
+                    </ul>
+                </div>
+                <!-- 3 Months + 2 ice bath + 1 steam -->
+                <div class="package-card">
+                    <div class="package-title">3 Months</div>
+                    <div class="price">₹ 7,000/-</div>
+                    <ul class="perks">
+                        <li><i class="fas fa-check-circle"></i> All gym facilities</li>
+                        <li><i class="fas fa-snowplow"></i> <strong>+2 Ice Baths</strong> (recovery therapy)</li>
+                        <li><i class="fas fa-hot-tub"></i> <strong>+1 Steam Session</strong></li>
+                        <li><i class="fas fa-chart-line"></i> Weekly progress tracking</li>
+                    </ul>
+                </div>
+                <!-- 6 Months +2 ice bath +2 steam + sipper bottle -->
+                <div class="package-card">
+                    <div class="package-title">6 Months</div>
+                    <div class="price">₹ 12,000/-</div>
+                    <ul class="perks">
+                        <li><i class="fas fa-check-circle"></i> Priority gym access</li>
+                        <li><i class="fas fa-snowplow"></i> <strong>+2 Ice Baths</strong></li>
+                        <li><i class="fas fa-hot-tub"></i> <strong>+2 Steam Sessions</strong></li>
+                        <li><i class="fas fa-tint"></i> <strong>+1 Exclusive Sipper Bottle</strong></li>
+                        <li><i class="fas fa-heartbeat"></i> Body composition analysis</li>
+                    </ul>
+                </div>
+                <!-- 12 Months +3 ice bath +3 steam + sipper + VIP shower -->
+                <div class="package-card">
+                    <div class="package-title">12 Months</div>
+                    <div class="price">₹ 18,000/-</div>
+                    <ul class="perks">
+                        <li><i class="fas fa-crown"></i> <strong>VIP Shower & Locker</strong></li>
+                        <li><i class="fas fa-snowplow"></i> <strong>+3 Ice Baths</strong></li>
+                        <li><i class="fas fa-hot-tub"></i> <strong>+3 Steam Sessions</strong></li>
+                        <li><i class="fas fa-tint"></i> <strong>+1 Sipper Bottle</strong></li>
+                        <li><i class="fas fa-calendar-alt"></i> Unlimited group classes</li>
+                        <li><i class="fas fa-user-check"></i> Priority trainer booking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trainers list with Fees (Personal Training) -->
+        <div id="trainers">
+            <div class="section-title"><i class="fas fa-users"></i> ELITE PERSONAL TRAINERS & FEES</div>
+            <div class="trainer-section">
+                <div class="trainer-table-wrapper">
+                    <table class="trainer-table">
+                        <thead>
+                            <tr>
+                                <th>Trainer Name</th>
+                                <th>Specialization</th>
+                                <th>Personal Training Fees (per month)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Raj</td>
+                                <td>Strength & conditioning</td>
+                                <td class="badge-fee">₹ 20,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Shivam</td>
+                                <td>Powerlifting / Bodybuilding</td>
+                                <td class="badge-fee">₹ 22,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Rahul</td>
+                                <td>Functional training / HIIT</td>
+                                <td class="badge-fee">₹ 30,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Priyank</td>
+                                <td>Weight loss & nutrition</td>
+                                <td class="badge-fee">₹ 28,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Manish</td>
+                                <td>Rehab & mobility</td>
+                                <td class="badge-fee">₹ 15,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Neil</td>
+                                <td>Calisthenics & core</td>
+                                <td class="badge-fee">₹ 12,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Vansh</td>
+                                <td>Sports specific training</td>
+                                <td class="badge-fee">₹ 20,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Rathi</td>
+                                <td>Advanced bodybuilding</td>
+                                <td class="badge-fee">₹ 27,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Sahil</td>
+                                <td>CrossFit & endurance</td>
+                                <td class="badge-fee">₹ 18,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-user-check"></i> Naman</td>
+                                <td>Holistic fitness & yoga</td>
+                                <td class="badge-fee">₹ 25,000/-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top: 20px; font-size: 0.85rem; text-align: right; opacity: 0.7;"><i
+                        class="fas fa-info-circle"></i> Personal training fees are monthly (12 sessions per month) –
+                    customize your plan with any trainer.</p>
+            </div>
+        </div>
+
+        <!-- Free Consultation + Contact Details: Gayatri Malik + guidance -->
+        <div id="contact">
+            <div class="consult-box">
+                <div class="consult-text">
+                    <h3><i class="fas fa-headset"></i> Free Consultation – Book your slot</h3>
+                    <p>Get a <strong>free consultation once</strong> with our expert advisor. Tailored guidance, body
+                        composition preview, and goal setting.</p>
+                    <p class="phone"><i class="fas fa-phone-alt"></i> Gayatri Malik : <strong>8920839743</strong></p>
+                    <div class="free-badge"><i class="fas fa-star-of-life"></i> Free guidance for all members</div>
+                    <p style="margin-top: 15px;"><i class="fas fa-chalkboard-user"></i> "Making your body worth it" –
+                        Personalized roadmap, diet tips & lifestyle integration.</p>
+                </div>
+                <div style="min-width: 180px;">
+                    <i class="fas fa-calendar-check"
+                        style="font-size: 4rem; color: #e63946; opacity: 0.8; display: block; text-align: center;"></i>
+                    <p style="margin-top: 10px; text-align: center;">Call / WhatsApp for<br>instant consultation</p>
+                    <a href="tel:8920839743" class="btn btn-primary"
+                        style="display: block; text-align: center; margin-top: 15px;">Call Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- extra professional gym equipment gallery row (visual interest) -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; margin: 20px 0 10px;">
+            <div style="display: flex; gap: 18px; background: #0b1017b3; border-radius: 80px; padding: 12px 24px;">
+                <i class="fas fa-dumbbell" style="font-size: 2rem; color: #e63946;"></i>
+                <i class="fas fa-running" style="font-size: 2rem; color: #e63946;"></i>
+                <i class="fas fa-heartbeat" style="font-size: 2rem; color: #e63946;"></i>
+                <i class="fas fa-stopwatch" style="font-size: 2rem; color: #e63946;"></i>
+                <i class="fas fa-apple-alt" style="font-size: 2rem; color: #e63946;"></i>
+            </div>
+        </div>
+
+        <!-- More Details Text with motivational line -->
+        <div
+            style="background: #03090fc9; border-radius: 30px; padding: 20px; margin: 35px 0 10px; text-align: center; border: 1px solid #e6394633;">
+            <p style="font-size: 1.2rem; font-weight: 600;"><i class="fas fa-quote-left"></i> More than a gym – A
+                lifestyle upgrade. Choose your path, we’ll build the champion inside you. <i
+                    class="fas fa-quote-right"></i></p>
+            <p style="margin-top: 10px;"><strong>Fit Box</strong> : State-of-the-art equipment, ice bath & steam
+                recovery, premium showers, and certified coaches. <br> For any inquiry, call Gayatri Malik directly:
+                <strong>8920839743</strong> & avail free guidance to begin your journey.</p>
+        </div>
+
+        <footer>
+            <p>© 2025 FIT BOX — Empowering your fitness journey. | Free consultation once | Making Your Body Worth It.
+            </p>
+            <p style="margin-top: 8px;"><i class="fas fa-map-marker-alt"></i> Located centrally | Open 5am – 11pm | Ice
+                Bath / Steam / VIP Shower included in eligible packs</p>
+        </footer>
+    </div>
+
+    <!-- Interactive snippet: just smooth anchor links and minimal console log for professionalism -->
     <script>
-        // Mobile menu toggle
-        const mobileBtn = document.getElementById('mobileMenuBtn');
-        const navLinks = document.getElementById('navLinks');
-        mobileBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('show');
-        });
-
-        // Smooth scroll + active class update
-        const links = document.querySelectorAll('.nav-links a');
-        links.forEach(link => {
-            link.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href').substring(1);
-                const targetElement = document.getElementById(targetId);
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === "#" || href === "") return;
+                const targetElement = document.querySelector(href);
                 if (targetElement) {
+                    e.preventDefault();
                     targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    navLinks.classList.remove('show'); // close mobile menu after click
-                    // update active class
-                    links.forEach(l => l.classList.remove('active'));
-                    this.classList.add('active');
                 }
             });
         });
-
-        // update active class on scroll
-        window.addEventListener('scroll', () => {
-            let scrollPos = window.scrollY + 100;
-            const sections = ['home', 'services', 'gallery', 'branches', 'contact'];
-            sections.forEach(sec => {
-                const section = document.getElementById(sec);
-                if (section) {
-                    const offsetTop = section.offsetTop;
-                    const offsetHeight = section.offsetHeight;
-                    if (scrollPos >= offsetTop && scrollPos < offsetTop + offsetHeight) {
-                        const correspondingLink = document.querySelector(`.nav-links a[href="#${sec}"]`);
-                        if (correspondingLink) {
-                            links.forEach(link => link.classList.remove('active'));
-                            correspondingLink.classList.add('active');
-                        }
-                    }
-                }
+        // Small interactive hover effect on equipment cards
+        const equipItems = document.querySelectorAll('.equip-card');
+        equipItems.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'scale(1.05)';
+                card.style.transition = '0.2s';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'scale(1)';
             });
         });
+        // Additional visual touch: display current year
+        const footer = document.querySelector('footer p');
+        if (footer) {
+            const year = new Date().getFullYear();
+            footer.innerHTML = footer.innerHTML.replace('2025', year);
+        }
     </script>
 </body>
 
